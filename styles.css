@@ -353,6 +353,13 @@ input[type="range"] { width: 100%; margin-top: 10px; accent-color: var(--k18-pur
   .doc-head { grid-template-columns: 1fr; }
   .doc-head img { width: 72px; margin: 0; order: -1; }
   .resume-grid, .report-grid, .canvas-grid { grid-template-columns: 1fr; }
+  .bond-matrix { display: block; }
+  .bond-matrix thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+  .bond-matrix tbody { display: block; }
+  .bond-matrix tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bond-matrix td { display: block; min-width: 0; padding: 10px; overflow-wrap: anywhere; }
+  .bond-matrix td::before { content: attr(data-label); display: block; margin-bottom: 7px; color: var(--k18-purple-deep); font-size: 7.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+  .bond-matrix td:last-child { grid-column: 1 / -1; }
   .page-footer { position: static; margin-top: 26px; }
   .continuation-head { align-items: flex-start; flex-direction: column; }
   .continuation-head .contact-line { justify-content: flex-start; }
