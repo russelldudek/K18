@@ -2,6 +2,8 @@
 
 An independent candidate campaign by Russell Dudek for K18's **AI Enablement & Solutions Lead** position.
 
+Expected GitHub Pages route: https://russelldudek.github.io/K18/
+
 The campaign argues that AI earns the right to scale when it fits the real structure of work: business value, data readiness, human authority, production ownership, and adoption. The central interactive artifact, the **AI Molecular Fit Contract**, lets a visitor test how those five bonds change the recommended operating mode for an illustrative use case.
 
 ## Campaign routes
