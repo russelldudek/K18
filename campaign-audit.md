@@ -35,6 +35,19 @@ Candidate facts are limited to the verified evidence record. The resume does not
 - PDF text and metadata scan: implemented
 - Forbidden private-system-name matches in the assembled local tree: 0
 
-## Completion boundary
+## Publication and rendered QA result
 
-The final campaign state, audited `main` head, rendered multi-viewport evidence, and live-site verification are recorded only after local QA, publication, canonical reread, and live retrieval are complete. This file will not label the campaign complete based on source assembly alone.
+- Public `main` branch: published and connector-confirmed
+- Expected Pages route: https://russelldudek.github.io/K18/
+- Rendered Chromium checks: 1440×900, 1280×800, 768×1024, and 390×844
+- Horizontal overflow at tested widths: none
+- Console and page errors during the rendered pass: none
+- Scenario change: verified; finance scenario returned a valid operating recommendation
+- Human-oversight stop condition: verified; the interaction moved to Hold
+- Resume → cover letter → resume navigation: verified
+- Reduced-motion rendering: verified at effectively zero animation and transition duration
+- All five PDF binaries: verified with valid PDF signatures; exact page counts remain covered by the automated audit
+
+## Live-verification boundary
+
+This session's managed browser policy blocks the `russelldudek.github.io` domain, so the deployed Pages response was not independently retrieved here. The campaign is accurately described as **published to public `main`; live-route retrieval constrained by the verification environment** rather than source-complete-only or falsely live-verified.
