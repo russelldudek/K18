@@ -39,8 +39,9 @@ Candidate facts are limited to the verified evidence record. The resume does not
 
 - Public `main` branch: published and connector-confirmed
 - Expected Pages route: https://russelldudek.github.io/K18/
-- Rendered Chromium checks: 1440×900, 1280×800, 768×1024, and 390×844
+- Rendered Chromium checks: 24 route/viewport combinations across all six routes at 1440×900, 1280×800, 768×1024, and 390×844
 - Horizontal overflow at tested widths: none
+- Mobile Fit Canvas repair: the expanded matrix found a 3-pixel table overflow at 390 pixels; the bond matrix now recomposes into a two-column labeled grid and the full matrix passes
 - Console and page errors during the rendered pass: none
 - Scenario change: verified; finance scenario returned a valid operating recommendation
 - Human-oversight stop condition: verified; the interaction moved to Hold
