@@ -1,0 +1,45 @@
+{
+  "campaign": "K18 AI Enablement & Solutions Lead",
+  "candidate": "Russell Dudek",
+  "canonicalBranch": "main",
+  "jobPosting": "https://job-boards.greenhouse.io/k18inc/jobs/5224116008",
+  "routes": [
+    "index.html",
+    "resume.html",
+    "cover-letter.html",
+    "interview-brief.html",
+    "90-day-plan.html",
+    "use-case-canvas.html"
+  ],
+  "source": [
+    "styles.css",
+    "brand-tokens.css",
+    "app.js",
+    "use-case-model.js",
+    "brand-intelligence.md",
+    "sources.md",
+    "campaign-audit.md",
+    "README.md"
+  ],
+  "metadata": [
+    "artifact-manifest.json",
+    "package.json"
+  ],
+  "tooling": [
+    "scripts/build_pdfs.py",
+    "scripts/audit-public.mjs",
+    "tests/campaign.test.mjs",
+    "tests/use-case-model.test.mjs"
+  ],
+  "assets": [
+    "assets/brand/k18-logo-purple-dark.png",
+    "assets/molecular-field.svg"
+  ],
+  "downloads": [
+    { "path": "docs/Russell-Dudek-K18-Resume.pdf", "pages": 2 },
+    { "path": "docs/Russell-Dudek-K18-Cover-Letter.pdf", "pages": 1 },
+    { "path": "docs/Russell-Dudek-K18-Interview-Brief.pdf", "pages": 4 },
+    { "path": "docs/Russell-Dudek-K18-90-Day-Plan.pdf", "pages": 2 },
+    { "path": "docs/Russell-Dudek-K18-AI-Molecular-Fit-Canvas.pdf", "pages": 1 }
+  ]
+}

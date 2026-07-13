@@ -1,0 +1,10 @@
+{
+  "name": "k18-ai-enablement-candidate-vision",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "audit": "node scripts/audit-public.mjs"
+  }
+}

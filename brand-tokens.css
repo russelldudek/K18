@@ -1,0 +1,20 @@
+:root {
+  --k18-black: #000000;
+  --k18-ink: #231f20;
+  --k18-white: #ffffff;
+  --k18-purple-deep: #6450bb;
+  --k18-purple-live: #655dc6;
+  --k18-lavender: #eceaff;
+  --k18-lilac: #bbb4f2;
+  --fit-discover: #a77517;
+  --fit-prototype: #655dc6;
+  --fit-embed: #237863;
+  --fit-hold: #bd465e;
+  --surface-muted: #f4f3f8;
+  --line: #d9d6e3;
+  --font-brand: "Helvetica Neue", HelveticaNeue, Helvetica, Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --content-max: 1280px;
+  --radius-large: 40px;
+  --radius-medium: 22px;
+}
